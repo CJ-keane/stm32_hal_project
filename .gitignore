@@ -1,0 +1,44 @@
+# ========================= 构建输出 =========================
+build/
+OBJ/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.su
+*.axf
+*.sct
+
+# ========================= CMake 生成物 ======================
+# 正常都在 build/ 下；这里再兜底防止在源码树里误生成
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+CMakeUserPresets.json
+
+# ========================= VS Code ===========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/c_cpp_properties.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# ========================= 系统 / 临时文件 ===================
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.swp
+*~
+*.bak
+*.orig
+*.rej

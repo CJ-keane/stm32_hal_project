@@ -1,0 +1,4 @@
+# 让 clangd 在 CMake 生成目录中查找 compile_commands.json
+# （STM32Cube 扩展未把本工程识别为 active project 时，需要手动指定）
+CompileFlags:
+  CompilationDatabase: build/Debug
